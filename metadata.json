@@ -1,0 +1,6 @@
+{
+  "name": "Flip 7 — Table en Ligne",
+  "description": "Jeu de cartes Flip 7 classique en ligne et multijoueur gratuit sur PC et mobile avec lobbys par code à 6 chiffres, statistiques et reconnexion automatique.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
